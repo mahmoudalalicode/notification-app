@@ -1,1 +1,123 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global RTL theme and variables */
+:root {
+  --bg: #0b1220;
+  --surface: #111827;
+  --surface-2: #0f172a;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --primary: #22d3ee;
+  --accent: #a78bfa;
+  --danger: #ef4444;
+  --ring: 0 0 0 2px rgba(34, 211, 238, 0.35);
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Cairo', system-ui, -apple-system, Segoe UI, Roboto, Arial, 'Apple Color Emoji',
+    'Segoe UI Emoji';
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #0b1220;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+button:focus {
+  outline: none;
+  box-shadow: var(--ring);
+}
+input,
+select,
+textarea {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid #1f2937;
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+input::placeholder {
+  color: var(--muted);
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: var(--surface-2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.brand {
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand .dot {
+  width: 10px;
+  height: 10px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+.notif-wrapper {
+  position: relative;
+}
+.notif-wrapper .list {
+  position: absolute;
+  right: 0;
+  top: 110%;
+  background: var(--surface-2);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  width: 320px;
+  border-radius: 16px;
+  padding: 8px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+.notif-wrapper .item {
+  padding: 10px 12px;
+  border-radius: 12px;
+  transition: 0.2s background;
+}
+.notif-wrapper .item:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+.notif-wrapper .badge {
+  background: var(--danger);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+}

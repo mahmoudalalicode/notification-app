@@ -1,0 +1,406 @@
+/* ===== تخصيصات لوحة التحكم ===== */
+.dashboard-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+    padding: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* ===== رأس الصفحة ===== */
+  .dashboard-header {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .header-main {
+    flex: 1;
+  }
+  
+  .dashboard-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  
+  .dashboard-title i {
+    font-size: 2.6rem;
+  }
+  
+  .dashboard-subtitle {
+    font-size: 1.1rem;
+    color: #64748b;
+    font-weight: 500;
+  }
+  
+  /* ===== معلومات المستخدم ===== */
+  .user-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #f8fafc;
+    padding: 1rem 1.5rem;
+    border-radius: 18px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  }
+  
+  .user-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: white;
+    box-shadow: 0 4px 12px rgba(102,126,234,0.3);
+  }
+  
+  .user-details .user-name {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #1e293b;
+  }
+  
+  .user-role {
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.2rem 0.8rem;
+    border-radius: 12px;
+    background: #e2e8f0;
+    color: #334155;
+  }
+  
+  /* ===== محتوى لوحة التحكم ===== */
+  .dashboard-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 2rem;
+  }
+  
+  /* ===== بطاقات ===== */
+  .dashboard-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+  }
+  
+  .dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  }
+  
+  .card-header {
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+  }
+  
+  .card-header-primary {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+  }
+  
+  .card-header-success {
+    background: linear-gradient(135deg, #48bb78, #38a169);
+  }
+  
+  .card-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  
+  .card-badge {
+    background: rgba(255,255,255,0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    backdrop-filter: blur(10px);
+  }
+  
+  .card-body {
+    padding: 2rem;
+  }
+  
+  /* ===== نموذج إضافة مستخدم ===== */
+  .add-user-form {
+    background: #f9fafc;
+    padding: 1.8rem;
+    border-radius: 16px;
+    margin-bottom: 2rem;
+    border: 1px solid #e2e8f0;
+  }
+  
+  .form-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .form-group {
+    margin-bottom: 0;
+  }
+  
+  .form-label {
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+    color: #475569;
+  }
+  
+  .form-control, .form-select {
+    width: 100%;
+    padding: 0.95rem;
+    border-radius: 12px;
+    border: 1.8px solid #cbd5e1;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .form-control:focus, .form-select:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 4px rgba(102,126,234,0.1);
+    outline: none;
+  }
+  
+  .btn-add {
+    background: linear-gradient(135deg, #48bb78, #38a169);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-add:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(72,187,120,0.4);
+  }
+  
+  /* ===== جدول المستخدمين ===== */
+  .users-table {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+  }
+  
+  .table-header {
+    padding: 1.25rem 1.5rem;
+    font-weight: 600;
+    color: #475569;
+    border-bottom: 1px solid #e2e8f0;
+    background: #f1f5f9;
+  }
+  
+  .table-container {
+    max-height: 380px;
+    overflow-y: auto;
+  }
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .table th, .table td {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+  }
+  
+  .table tr:hover td {
+    background: #f0f4f8;
+  }
+  
+  .user-avatar-small {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+  }
+  
+  .role-badge {
+    padding: 0.45rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-block;
+    text-align: center;
+  }
+  
+  .role-admin {
+    background: linear-gradient(135deg, #fed7d7, #feb2b2);
+    color: #c53030;
+  }
+  
+  .role-user {
+    background: linear-gradient(135deg, #c6f6d5, #9ae6b4);
+    color: #22543d;
+  }
+  
+  .btn-delete {
+    background: linear-gradient(135deg, #fed7d7, #feb2b2);
+    color: #c53030;
+    padding: 0.7rem 1.2rem;
+    border-radius: 10px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .btn-delete:hover {
+    background: linear-gradient(135deg, #feb2b2, #fc8181);
+    transform: translateY(-2px);
+  }
+  
+  /* ===== الإشعارات ===== */
+  .notification-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .btn-send {
+    background: linear-gradient(135deg, #48bb78, #38a169);
+    color: white;
+    border: none;
+    padding: 1.2rem 2rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-send:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(72,187,120,0.4);
+  }
+  
+  /* ===== الإحصائيات ===== */
+  .quick-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  
+  .stat-card {
+    background: #f1f5f9;
+    border-radius: 16px;
+    border: 1px solid #cbd5e1;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  }
+  
+  .stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.6rem;
+  }
+  
+  .stat-icon-primary {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+  }
+  
+  .stat-icon-success {
+    background: linear-gradient(135deg, #48bb78, #38a169);
+  }
+  
+  .stat-number {
+    font-weight: 800;
+    font-size: 1.9rem;
+    color: #1e293b;
+  }
+  
+  .stat-label {
+    font-weight: 600;
+    color: #64748b;
+    font-size: 1rem;
+  }
+  
+  /* ===== استجابة الشاشة ===== */
+  @media (max-width: 1024px) {
+    .dashboard-grid { grid-template-columns: 1fr; }
+    .form-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .quick-stats { grid-template-columns: 1fr; }
+  }
+  
+  @media (max-width: 768px) {
+    .header-content { flex-direction: column; text-align: center; gap: 1rem; }
+    .user-info { justify-content: center; width: 100%; }
+  }
+  
+  @media (max-width: 480px) {
+    .user-info-cell { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+    .stat-card { flex-direction: column; text-align: center; gap: 0.8rem; }
+  }
+  
